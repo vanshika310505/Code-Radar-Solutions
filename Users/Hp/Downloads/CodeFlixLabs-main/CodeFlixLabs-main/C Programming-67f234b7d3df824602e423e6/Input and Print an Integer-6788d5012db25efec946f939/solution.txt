@@ -1,0 +1,1 @@
+[{"code":"#include<stdio.h>\r\nint main(){\r\n    int x;\r\n    scanf(\"%d\",&x);\r\n    printf(\"You entered: %d\",x);\r\n}","language":"c","time":"2025-04-16T18:57:34.313Z","isCorrect":true}]

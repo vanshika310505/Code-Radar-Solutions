@@ -1,0 +1,1 @@
+[{"code":"#include<stdio.h>\r\nint searchInRotatedArray(int arr[],int n,int target){\r\n    for(int i=0;i<n;i++){\r\n        if(arr[i]==target){\r\n            return i;\r\n        }\r\n    }\r\n    return -1;\r\n}","language":"c","time":"2025-05-27T19:19:09.965Z","isCorrect":true}]

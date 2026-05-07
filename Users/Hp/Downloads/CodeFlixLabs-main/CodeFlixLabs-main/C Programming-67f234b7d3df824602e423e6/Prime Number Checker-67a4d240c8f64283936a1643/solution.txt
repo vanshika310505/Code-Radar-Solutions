@@ -1,0 +1,1 @@
+[{"code":"#include <stdio.h>\r\n#include <stdbool.h>\r\n\r\n// Function to check if a number is prime\r\nbool isPrime(int t) {\r\n    if (t<= 1)\r\n        return false;\r\n    for (int i = 2; i * i <= t; i++) {\r\n        if (t % i == 0)\r\n            return false;\r\n    }\r\n    return true;\r\n}","language":"c","time":"2025-04-21T19:15:16.938Z","isCorrect":true}]

@@ -1,0 +1,1 @@
+[{"code":"#include<stdio.h>\r\nint main(){\r\n    int a,b;\r\n    scanf(\"%d %d\",&a,&b);\r\n    if(a>b){\r\n        printf(\"%d\",a);\r\n    }\r\n    else{\r\n        printf(\"%d\",b);\r\n    }\r\n}","language":"c","time":"2025-04-18T05:48:25.554Z","isCorrect":true}]

@@ -1,0 +1,1 @@
+[{"code":"#include<stdio.h>\r\nint main(){\r\n    float r;\r\n    scanf(\"%f\",&r);\r\n    printf(\"Area: %.2f\",3.14*r*r);\r\n}","language":"c","time":"2025-04-16T19:31:30.053Z","isCorrect":true}]
